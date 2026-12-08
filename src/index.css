@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  /* Semantic Status Colors */
+  --color-status-safe: #166534;
+  --color-status-safe-bg: #dcfce7;
+  --color-status-safe-ink: #14532d;
+  --color-status-target: #9a3412;
+  --color-status-target-bg: #ffedd5;
+  --color-status-target-ink: #7c2d12;
+  --color-status-reach: #ba1a1a;
+  --color-status-reach-bg: #ffdad6;
+  --color-status-reach-ink: #93000a;
+
+  /* Core Warm Parchment Ledger Palette */
+  --color-ledger-primary: #781f00;
+  --color-ledger-on-primary: #ffffff;
+  --color-ledger-primary-hover: #9a3412;
+  --color-ledger-primary-soft: #ffbda9;
+  --color-ledger-secondary: #904d00;
+  --color-ledger-tertiary: #004172;
+
+  --color-ledger-surface: #fbf9f5;
+  --color-ledger-surface-lowest: #ffffff;
+  --color-ledger-surface-low: #f5f3ef;
+  --color-ledger-surface-mid: #efeeea;
+  --color-ledger-surface-high: #eae8e4;
+  --color-ledger-surface-highest: #e4e2de;
+  --color-ledger-surface-variant: #fcdcd3;
+
+  --color-ledger-ink: #1b1c1a;
+  --color-ledger-ink-muted: #57423c;
+  --color-ledger-outline: #8b716a;
+  --color-ledger-border: #dec0b7;
+
+  /* Typography */
+  --font-display: "Crimson Pro", Georgia, serif;
+  --font-headline: "Crimson Pro", Georgia, serif;
+  --font-title: "Commissioner", system-ui, sans-serif;
+  --font-body: "Commissioner", system-ui, sans-serif;
+  --font-label: "Commissioner", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-ledger-surface);
+    color: var(--color-ledger-ink);
+    font-family: var(--font-body);
+    scroll-padding-top: 4.5rem;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-ledger-surface);
+    color: var(--color-ledger-ink);
+  }
+
+  /* Subtle custom form select chevron styling consistent across browsers */
+  select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2357423c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.65rem center;
+    background-size: 16px 16px;
+    padding-right: 2.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

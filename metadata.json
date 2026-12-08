@@ -1,0 +1,6 @@
+{
+  "name": "RankSetu",
+  "description": "Competitive Exam, Eligibility & Multi-Category College Cutoff Finder across 59 Indian entrance exams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

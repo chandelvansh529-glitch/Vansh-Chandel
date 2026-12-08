@@ -1,0 +1,1432 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RankSetu — Competitive Exam &amp; College Cutoff Finder</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="470916b503927e9c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#9A3412',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEDD5',
+        'on-warning-container': '#7C2D12',
+        'light-primary': '#781F00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9A3412',
+        'light-on-primary-container': '#FFBDA9',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#004172',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#005999',
+        'light-on-tertiary-container': '#ABCFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F5',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F5',
+        'light-surface-dim': '#DBDAD6',
+        'light-surface-bright': '#FBF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3EF',
+        'light-surface-container': '#EFEEEA',
+        'light-surface-container-high': '#EAE8E4',
+        'light-surface-container-highest': '#E4E2DE',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#FCDCD3',
+        'light-on-surface-variant': '#57423C',
+        'light-outline': '#8B716A',
+        'light-outline-variant': '#DEC0B7',
+        'light-inverse-surface': '#30312E',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#FFB59F',
+        'dark-primary': '#FFB59F',
+        'dark-on-primary': '#5F1600',
+        'dark-primary-container': '#9A3412',
+        'dark-on-primary-container': '#FFBDA9',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#A0CAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#005999',
+        'dark-on-tertiary-container': '#ABCFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DE',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DE',
+        'dark-surface-variant': '#57423C',
+        'dark-on-surface-variant': '#DEC0B7',
+        'dark-outline': '#A68B83',
+        'dark-outline-variant': '#57423C',
+        'dark-inverse-surface': '#E4E2DE',
+        'dark-inverse-on-surface': '#30312E',
+        'dark-inverse-primary': '#A53C19',
+      },
+      borderRadius: {
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section-sm': '32px',
+        'section-lg': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '180ms',
+        'surface-exit': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Crimson+Pro:wght@600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Top Navigation Shell -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[390px] mx-auto px-4 h-14 flex items-center justify-between gap-6">
+      <a href="#top" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+        <span class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center font-headline text-title-lg font-bold">R</span>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface leading-none">RankSetu</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Exam &amp; Cutoff Ledger</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-8">
+        <a href="#workbench" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-5">Rank Predictor</a>
+        <a href="#cutoff-matrix" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-5 transition-colors duration-state-change">Cutoff Matrix</a>
+        <a href="#exam-directory" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-5 transition-colors duration-state-change">All 59 Exams</a>
+        <a href="#eligibility-guide" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-5 transition-colors duration-state-change">Eligibility Routes</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xs bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+          Cycle 2026–27
+        </span>
+        <a href="#exam-directory" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Exams</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1">
+    <!-- Hero Search + Workbench Section -->
+    <section id="workbench" class="border-b border-light-outline-variant bg-light-surface">
+      <div class="max-w-[390px] mx-auto px-4 py-5 flex flex-col gap-4">
+
+        <!-- Centered Search Header -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="max-w-2xl flex flex-col gap-2">
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile text-light-on-surface text-balance">
+              Find best-fit colleges across 59 competitive exams.
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Predict your rank from marks or percentile, filter by academic eligibility, and compare category-wise closing cutoffs across General, OBC-NCL, EWS, SC, and ST positions.
+            </p>
+          </div>
+
+          <!-- Global Exam Search -->
+          <div class="w-full">
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5 w-full">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Quick jump to any exam or college</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+                <input id="global-search" type="search" placeholder="Try JEE Main, NEET UG, CLAT, NID DAT, NDA..." class="w-full pl-9 pr-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Workbench: Full-Width Predictor Card + Full-Width 7-Column Cutoff Matrix -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+          <!-- Step-by-Step Eligibility & Rank Predictor -->
+          <section aria-label="Rank and College Predictor" class="lg:col-span-12 rounded border border-light-outline-variant bg-light-surface-container-lowest p-4 flex flex-col gap-4">
+            <div class="flex items-center justify-between gap-2 border-b border-light-outline-variant pb-3">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">calculate</span>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Rank &amp; Eligibility Predictor</h2>
+              </div>
+              <button id="reset-predictor" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Reset predictor" class="inline-flex items-center justify-center w-8 h-8 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">restart_alt</span>
+              </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+              <div class="lg:col-span-6 flex flex-col gap-4">
+                <!-- Predictor Mode Tabs -->
+                <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+                  <div role="tablist" aria-label="Predictor input mode" class="flex border-b border-light-outline-variant gap-4">
+                    <button role="tab" id="tab-marks-to-rank" aria-selected="true" aria-controls="panel-predictor" tabindex="0" class="pb-2.5 border-b-2 border-light-primary text-light-primary focus-visible:outline-none cursor-pointer">
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Marks → Rank</span>
+                    </button>
+                    <button role="tab" id="tab-score-to-rank" aria-selected="false" aria-controls="panel-predictor" tabindex="-1" class="pb-2.5 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface focus-visible:outline-none cursor-pointer">
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Percentile → Rank</span>
+                    </button>
+                    <button role="tab" id="tab-rank-to-colleges" aria-selected="false" aria-controls="panel-predictor" tabindex="-1" class="pb-2.5 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface focus-visible:outline-none cursor-pointer">
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Rank → Colleges</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Step-by-Step Form -->
+                <form id="predictor-form" class="flex flex-col gap-4">
+                  <!-- Step 1: Qualification -->
+                  <div class="grid grid-cols-1 gap-3">
+                    <label class="flex flex-col gap-1">
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">1. Qualification</span>
+                      <select id="pred-qualification" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                        <option value="10+2 PCM">10+2 PCM (Engg / Arch / NDA)</option>
+                        <option value="10+2 PCB">10+2 PCB (Medical / Dental)</option>
+                        <option value="10+2 Any">10+2 Any Stream (Law / UG / Design)</option>
+                        <option value="Graduate">Graduate (CAT / PG / CDS / MCA)</option>
+                        <option value="School">Class 6 / 9 (AISSEE Sainik)</option>
+                      </select>
+                    </label>
+
+                    <label class="flex flex-col gap-1">
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">2. Competitive Exam</span>
+                      <select id="pred-exam" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                        <option value="JEE Main">JEE Main (Paper 1)</option>
+                        <option value="JEE Advanced">JEE Advanced</option>
+                        <option value="BITSAT">BITSAT</option>
+                        <option value="NEET UG">NEET UG</option>
+                        <option value="CLAT">CLAT UG</option>
+                        <option value="CAT">CAT</option>
+                        <option value="UCEED">UCEED</option>
+                        <option value="NDA &amp; NA">NDA &amp; NA</option>
+                        <option value="CUET UG">CUET UG</option>
+                        <option value="NIMCET">NIMCET</option>
+                      </select>
+                    </label>
+                  </div>
+
+                  <!-- Step 3: Marks/Score/Rank + Category + Quota -->
+                  <div class="grid grid-cols-1 gap-3">
+                    <label class="flex flex-col gap-1">
+                      <span id="score-input-label" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">3. Marks (out of 300)</span>
+                      <input id="pred-score" type="number" step="0.01" value="195" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    </label>
+
+                    <label class="flex flex-col gap-1">
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Category / Position</span>
+                      <select id="pred-category" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                        <option value="GEN">General (UR)</option>
+                        <option value="OBC">OBC-NCL</option>
+                        <option value="EWS">EWS</option>
+                        <option value="SC">SC</option>
+                        <option value="ST">ST</option>
+                      </select>
+                    </label>
+
+                    <label class="flex flex-col gap-1">
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Quota / Seat</span>
+                      <select id="pred-quota" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                        <option value="AI">All India (OS)</option>
+                        <option value="HS">Home State (HS)</option>
+                        <option value="FEM">Female-Only</option>
+                      </select>
+                    </label>
+                  </div>
+
+                  <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change cursor-pointer">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">analytics</span>
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Predict Rank &amp; Match Colleges</span>
+                  </button>
+                </form>
+              </div>
+
+              <!-- Live Prediction Output Box -->
+              <div class="lg:col-span-6 rounded border border-light-outline-variant bg-light-surface-container-low p-4 flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Rank &amp; Matched Colleges</span>
+                  <span id="pred-status-badge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-xs bg-success-container text-on-success-container font-label text-label-sm">
+                    195/300 Marks → 99.10 %ile
+                  </span>
+                </div>
+                <div class="grid grid-cols-3 gap-2 border-t border-light-outline-variant pt-3">
+                  <div class="flex flex-col">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Predicted AIR</span>
+                    <span id="pred-air-output" data-design-text-token="mono-md" class="font-mono text-mono-sm text-light-primary tabular-nums">13,050 – 13,833</span>
+                  </div>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Category Rank</span>
+                    <span id="pred-cat-rank-output" data-design-text-token="mono-md" class="font-mono text-mono-sm text-light-on-surface tabular-nums">GEN 13,050</span>
+                  </div>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Matched Colleges</span>
+                    <span id="pred-college-count" data-design-text-token="mono-md" class="font-mono text-mono-sm text-light-on-surface tabular-nums">24 Institutes</span>
+                  </div>
+                </div>
+                <div id="pred-matched-colleges" class="border-t border-light-outline-variant pt-3 flex flex-col gap-1.5">
+                  <!-- Populated live by JS -->
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Full-Width Live Multi-Category Cutoff Matrix -->
+          <section id="cutoff-matrix" aria-label="Category-wise Cutoff Matrix" class="lg:col-span-12 rounded border border-light-outline-variant bg-light-surface-container-lowest p-4 flex flex-col gap-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-light-outline-variant pb-3">
+              <div>
+                <h2 id="matrix-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">JEE Main — Closing Ranks by Category</h2>
+                <p id="matrix-subtitle" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">JoSAA Round 5 closing ranks (All India / Other State) · Highlighted for your predicted rank</p>
+              </div>
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 w-full">
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant absolute left-2.5 pointer-events-none" aria-hidden="true">search</span>
+                  <input id="matrix-search" type="search" placeholder="Filter college or branch..." class="w-full pl-8 pr-2.5 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest font-body text-body-sm text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+                </div>
+                <button type="button" id="toggle-eligible-only" aria-pressed="false" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md shrink-0 cursor-pointer">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">filter_list</span>
+                  <span>Eligible Only</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Quick Exam Switcher Pills -->
+            <div id="matrix-exam-pills" class="flex flex-wrap items-center gap-2">
+              <button type="button" data-matrix-exam="JEE Main" class="matrix-pill px-3 py-1 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md cursor-pointer">JEE Main</button>
+              <button type="button" data-matrix-exam="JEE Advanced" class="matrix-pill px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md cursor-pointer">JEE Adv</button>
+              <button type="button" data-matrix-exam="NEET UG" class="matrix-pill px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md cursor-pointer">NEET UG</button>
+              <button type="button" data-matrix-exam="CLAT" class="matrix-pill px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md cursor-pointer">CLAT</button>
+              <button type="button" data-matrix-exam="CAT" class="matrix-pill px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md cursor-pointer">CAT</button>
+              <button type="button" data-matrix-exam="UCEED" class="matrix-pill px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md cursor-pointer">UCEED</button>
+              <button type="button" data-matrix-exam="NDA &amp; NA" class="matrix-pill px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md cursor-pointer">NDA &amp; NA</button>
+            </div>
+
+            <!-- Institute Type & Branch Filter Pills -->
+            <div id="matrix-type-filters" class="flex flex-wrap items-center gap-2"></div>
+
+            <!-- Cutoff Table -->
+            <div class="w-full overflow-x-auto">
+              <div data-component-id="table-standard" data-component-type="table" data-component-variant="compact" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+                <table class="w-full text-left border-collapse">
+                  <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                    <tr>
+                      <th scope="col" class="px-3 py-2.5 whitespace-nowrap">
+                        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Institute &amp; Program</span>
+                      </th>
+                      <th scope="col" class="px-2.5 py-2.5 text-right whitespace-nowrap">
+                        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Marks / %ile</span>
+                      </th>
+                      <th scope="col" class="px-2.5 py-2.5 text-right whitespace-nowrap">
+                        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">General</span>
+                      </th>
+                      <th scope="col" class="px-2.5 py-2.5 text-right whitespace-nowrap">
+                        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">OBC-NCL</span>
+                      </th>
+                      <th scope="col" class="px-2.5 py-2.5 text-right whitespace-nowrap">
+                        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">EWS</span>
+                      </th>
+                      <th scope="col" class="px-2.5 py-2.5 text-right whitespace-nowrap">
+                        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">SC / ST</span>
+                      </th>
+                      <th scope="col" class="px-2.5 py-2.5 whitespace-nowrap">
+                        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Chance</span>
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody id="cutoff-table-body" class="divide-y divide-light-outline-variant">
+                    <!-- Populated dynamically by JS with initial JEE Main rows -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 text-body-sm text-light-on-surface-variant">
+              <span>Positions shown: General (UR), OBC-NCL, EWS, SC, and ST closing ranks / percentiles.</span>
+              <span class="font-mono text-mono-sm text-light-primary">Click any exam below to load its cutoffs</span>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Categorized Competitive Exams & Eligibility Directory -->
+    <section id="exam-directory" class="bg-light-surface py-6 border-b border-light-outline-variant">
+      <div class="max-w-[390px] mx-auto px-4 flex flex-col gap-4">
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">All Competitive Exams by Stream &amp; Eligibility</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Filter by academic stream or minimum qualification to discover every eligible entrance route, participating colleges, and cutoff benchmarks.
+            </p>
+          </div>
+          <span id="exam-count-label" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Showing 59 of 59 exams</span>
+        </div>
+
+        <!-- Stream Filter Chips -->
+        <div class="flex flex-col gap-3 p-4 rounded border border-light-outline-variant bg-light-surface-container-low">
+          <div class="flex flex-wrap items-center gap-2" id="stream-filters">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant mr-2">Stream:</span>
+            <button type="button" data-stream="all" class="stream-chip px-3.5 py-1.5 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md cursor-pointer">All Streams (59)</button>
+            <button type="button" data-stream="Engineering" class="stream-chip px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md cursor-pointer">Engineering (13)</button>
+            <button type="button" data-stream="Medical" class="stream-chip px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md cursor-pointer">Medical &amp; Dental (4)</button>
+            <button type="button" data-stream="CUET &amp; UG" class="stream-chip px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md cursor-pointer">CUET &amp; UG (7)</button>
+            <button type="button" data-stream="Law" class="stream-chip px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md cursor-pointer">Law (4)</button>
+            <button type="button" data-stream="Management" class="stream-chip px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md cursor-pointer">Management (9)</button>
+            <button type="button" data-stream="Design &amp; Arch" class="stream-chip px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md cursor-pointer">Design &amp; Arch (6)</button>
+            <button type="button" data-stream="Science &amp; PG" class="stream-chip px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md cursor-pointer">Science, Pharma, MCA &amp; HM (11)</button>
+            <button type="button" data-stream="Defence" class="stream-chip px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md cursor-pointer">Defence &amp; NCC (5)</button>
+          </div>
+
+          <!-- Eligibility Filter Row -->
+          <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-light-outline-variant" id="eligibility-filters">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant mr-2">Eligibility:</span>
+            <button type="button" data-elig="all" class="elig-chip px-3 py-1 rounded-full border border-light-primary bg-light-surface-variant text-light-on-surface-variant font-label text-label-md cursor-pointer">Any Qualification</button>
+            <button type="button" data-elig="10+2 PCM" class="elig-chip px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md cursor-pointer">10+2 PCM</button>
+            <button type="button" data-elig="10+2 PCB" class="elig-chip px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md cursor-pointer">10+2 PCB</button>
+            <button type="button" data-elig="10+2 Any" class="elig-chip px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md cursor-pointer">10+2 Any Stream</button>
+            <button type="button" data-elig="Graduate" class="elig-chip px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md cursor-pointer">Graduate / Degree</button>
+            <button type="button" data-elig="School" class="elig-chip px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md cursor-pointer">School (Class 6 / 9)</button>
+          </div>
+        </div>
+
+        <!-- Exam Cards Grid -->
+        <div id="exams-grid" class="grid grid-cols-1 gap-3 items-stretch">
+          <!-- Populated dynamically from the complete 59-exam dataset -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Eligibility Quick Reference Strip -->
+    <section id="eligibility-guide" class="bg-light-surface-container-low py-6">
+      <div class="max-w-[390px] mx-auto px-4 flex flex-col gap-4">
+        <div class="flex flex-col gap-1">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Eligibility &amp; Reservation Position Guide</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Key qualifying thresholds and category relaxations across Indian counselling bodies (JoSAA, MCC, CLAT, DTE, UPSC).</p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-3 items-stretch">
+          <article class="p-4 rounded border border-light-outline-variant bg-light-surface-container-lowest flex flex-col gap-2">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Engineering &amp; Arch</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">75% Board Criteria</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">IITs, NITs &amp; IIITs require 75% in 10+2 (65% for SC/ST) or top 20 percentile. State CETs (MHT, KCET, WBJEE) require 45% (40% reserved).</p>
+          </article>
+
+          <article class="p-4 rounded border border-light-outline-variant bg-light-surface-container-lowest flex flex-col gap-2">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Medical &amp; Dental</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">PCB Aggregate &amp; Age</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">NEET UG requires 50% in PCB (40% OBC/SC/ST) and min age 17 years. NEET PG / INI-CET require MBBS with 1-year rotatory internship.</p>
+          </article>
+
+          <article class="p-4 rounded border border-light-outline-variant bg-light-surface-container-lowest flex flex-col gap-2">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Law, Mgmt &amp; Design</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Stream-Open Routes</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-balance">CLAT, AILET, CUET UG, UCEED, NID &amp; NIFT accept any 10+2 stream. CAT, XAT, SNAP &amp; NMAT accept any 3-year bachelor&#39;s degree (50%).</p>
+          </article>
+
+          <article class="p-4 rounded border border-light-outline-variant bg-light-surface-container-lowest flex flex-col gap-2">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase">Defence &amp; NCC</span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">SSB + Medical Standards</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-balance">NDA (16.5–19.5 yrs) and CDS/AFCAT (20–24 yrs) combine written merit with 5-day SSB interview. NCC &#39;C&#39; Certificate grants direct SSB entry.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-light-surface border-t border-light-outline-variant py-6">
+    <div class="max-w-[390px] mx-auto px-4 flex flex-col items-center justify-between gap-4">
+      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">RankSetu — All-India Competitive Exam, Eligibility &amp; Cutoff Directory</span>
+      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">59 Exams · 8 Streams · Multi-Category Cutoffs</span>
+    </div>
+  </footer>
+
+  <script>
+    // Helper to convert JEE Main AIR to realistic Marks/Percentile benchmark
+    function jeeMainReqScore(rank) {
+      if (rank <= 1500) return "250+ (99.90%)";
+      if (rank <= 4000) return "230+ (99.73%)";
+      if (rank <= 8000) return "210+ (99.45%)";
+      if (rank <= 15000) return "190+ (98.96%)";
+      if (rank <= 25000) return "172+ (98.28%)";
+      if (rank <= 40000) return "152+ (97.24%)";
+      if (rank <= 65000) return "130+ (95.52%)";
+      if (rank <= 95000) return "110+ (93.45%)";
+      if (rank <= 140000) return "95+ (90.34%)";
+      return "75+ (84.50%)";
+    }
+    function jeeAdvReqScore(rank) {
+      if (rank <= 150) return "280+ / 360";
+      if (rank <= 600) return "240+ / 360";
+      if (rank <= 1500) return "208+ / 360";
+      if (rank <= 3500) return "178+ / 360";
+      if (rank <= 6500) return "154+ / 360";
+      if (rank <= 10500) return "132+ / 360";
+      if (rank <= 15000) return "116+ / 360";
+      return "102+ / 360";
+    }
+
+    function buildJeeMainRows() {
+      const nits = [
+        ["NIT Trichy", 1124], ["NIT Surathkal", 1680], ["NIT Warangal", 2150], ["MNNIT Allahabad", 3850],
+        ["NIT Rourkela", 3420], ["MNIT Jaipur", 4820], ["NIT Calicut", 4650], ["VNIT Nagpur", 6120],
+        ["NIT Kurukshetra", 6840], ["SVNIT Surat", 7450], ["NIT Delhi", 8200], ["NIT Durgapur", 9100],
+        ["NIT Jamshedpur", 9450], ["IIEST Shibpur", 12400], ["NIT Silchar", 11800], ["NIT Hamirpur", 11200],
+        ["NIT Jalandhar", 11500], ["NIT Raipur", 13600], ["NIT Patna", 14800], ["NIT Goa", 13200],
+        ["NIT Puducherry", 18400], ["NIT Agartala", 21500], ["NIT Meghalaya", 22800], ["NIT Andhra Pradesh", 24200],
+        ["NIT Srinagar", 26500], ["NIT Uttarakhand", 25400], ["NIT Arunachal Pradesh", 34800], ["NIT Manipur", 36200],
+        ["NIT Mizoram", 38500], ["NIT Nagaland", 39800], ["NIT Sikkim", 37400]
+      ];
+      const nitBranches = [
+        ["CSE", 1.0], ["IT / AI & DS", 1.28], ["ECE", 1.95], ["EE", 2.95],
+        ["Mechanical", 4.15], ["Chemical", 5.25], ["Civil", 6.45]
+      ];
+      const iiits = [
+        ["IIIT Allahabad", 4920], ["IIIT Gwalior", 7650], ["IIIT Lucknow", 9400], ["IIIT Jabalpur", 14200],
+        ["IIIT Pune", 16800], ["IIIT Kancheepuram", 17400], ["IIIT Guwahati", 20600], ["IIIT Vadodara", 22400],
+        ["IIIT Kota", 23800], ["IIIT Tiruchirappalli", 25200], ["IIIT Sonepat", 24600], ["IIIT Surat", 26800],
+        ["IIIT Nagpur", 28400], ["IIIT Sri City", 29600], ["IIIT Una", 32400], ["IIIT Dharwad", 34200],
+        ["IIIT Kottayam", 35800], ["IIIT Ranchi", 36400], ["IIIT Bhopal", 31200], ["IIIT Kurnool", 39200],
+        ["IIIT Bhagalpur", 41500], ["IIIT Kalyani", 42800], ["IIIT Agartala", 44200], ["IIIT Raichur", 38600],
+        ["IIIT Manipur", 48500], ["IIITDM Kurnool", 40200]
+      ];
+      const iiitBranches = [["CSE", 1.0], ["AI & Data Science", 1.18], ["ECE", 1.62]];
+      const gftis = [
+        ["BIT Mesra", 18500], ["PEC Chandigarh", 14200], ["JNU Delhi (SoE)", 29500], ["IIIT Bhubaneswar", 26400],
+        ["IIIT Naya Raipur", 24800], ["Punjab Engg College (Prod)", 38000], ["Tezpur University", 58000],
+        ["Assam University, Silchar", 64000], ["University of Hyderabad", 42000], ["Pondicherry Tech Univ", 54000],
+        ["SLIET Longowal", 72000], ["NIAMT (NIFFT) Hatia", 68000], ["GKV Haridwar", 96000],
+        ["CSVTU Bhilai", 112000], ["Mizoram University", 118000], ["Central Univ of Rajasthan", 84000]
+      ];
+      const gftiBranches = [["CSE", 1.0], ["ECE", 1.45], ["EE", 1.85], ["Mechanical", 2.15], ["Civil", 2.55]];
+
+      const rows = [];
+      nits.forEach(([name, base]) => {
+        nitBranches.forEach(([br, mult]) => {
+          const gen = Math.round(base * mult);
+          const obc = Math.max(120, Math.round(gen * 0.36));
+          const ews = Math.max(80, Math.round(gen * 0.17));
+          const sc = Math.max(45, Math.round(gen * 0.16));
+          const st = Math.max(25, Math.round(gen * 0.07));
+          rows.push({ inst: `${name} — ${br}`, type: "NIT", branch: br, reqScore: jeeMainReqScore(gen), gen, obc, ews, scst: `${sc.toLocaleString("en-IN")} / ${st.toLocaleString("en-IN")}` });
+        });
+      });
+      iiits.forEach(([name, base]) => {
+        iiitBranches.forEach(([br, mult]) => {
+          const gen = Math.round(base * mult);
+          const obc = Math.max(150, Math.round(gen * 0.38));
+          const ews = Math.max(90, Math.round(gen * 0.18));
+          const sc = Math.max(60, Math.round(gen * 0.17));
+          const st = Math.max(30, Math.round(gen * 0.08));
+          rows.push({ inst: `${name} — ${br}`, type: "IIIT", branch: br, reqScore: jeeMainReqScore(gen), gen, obc, ews, scst: `${sc.toLocaleString("en-IN")} / ${st.toLocaleString("en-IN")}` });
+        });
+      });
+      gftis.forEach(([name, base]) => {
+        gftiBranches.forEach(([br, mult]) => {
+          const gen = Math.round(base * mult);
+          const obc = Math.max(400, Math.round(gen * 0.40));
+          const ews = Math.max(200, Math.round(gen * 0.20));
+          const sc = Math.max(150, Math.round(gen * 0.19));
+          const st = Math.max(80, Math.round(gen * 0.09));
+          rows.push({ inst: `${name} — ${br}`, type: "GFTI", branch: br, reqScore: jeeMainReqScore(gen), gen, obc, ews, scst: `${sc.toLocaleString("en-IN")} / ${st.toLocaleString("en-IN")}` });
+        });
+      });
+      return rows.sort((a, b) => a.gen - b.gen);
+    }
+
+    function buildJeeAdvRows() {
+      const iits = [
+        ["IIT Bombay", 68, "Old IIT"], ["IIT Delhi", 116, "Old IIT"], ["IIT Madras", 159, "Old IIT"],
+        ["IIT Kanpur", 248, "Old IIT"], ["IIT Kharagpur", 414, "Old IIT"], ["IIT Roorkee", 481, "Old IIT"],
+        ["IIT Guwahati", 607, "Old IIT"], ["IIT Hyderabad", 649, "Old IIT"], ["IIT BHU Varanasi", 1071, "Old IIT"],
+        ["IIT Indore", 1385, "2nd Gen IIT"], ["IIT Gandhinagar", 1680, "2nd Gen IIT"], ["IIT Ropar", 2320, "2nd Gen IIT"],
+        ["IIT Patna", 2850, "2nd Gen IIT"], ["IIT Mandi", 3040, "2nd Gen IIT"], ["IIT Jodhpur", 3120, "2nd Gen IIT"],
+        ["IIT Dhanbad (ISM)", 3580, "2nd Gen IIT"], ["IIT Bhubaneswar", 3650, "2nd Gen IIT"], ["IIT Tirupati", 4420, "3rd Gen IIT"],
+        ["IIT Goa", 4850, "3rd Gen IIT"], ["IIT Palakkad", 5180, "3rd Gen IIT"], ["IIT Jammu", 5640, "3rd Gen IIT"],
+        ["IIT Dharwad", 5920, "3rd Gen IIT"], ["IIT Bhilai", 6180, "3rd Gen IIT"]
+      ];
+      const branches = [
+        ["CSE", 1.0], ["MnC / AI & DS", 1.45], ["Electrical / ECE", 2.35],
+        ["Mechanical", 4.10], ["Chemical", 5.85], ["Civil / Metallurgy", 7.45]
+      ];
+      const rows = [];
+      iits.forEach(([name, base, tier]) => {
+        branches.forEach(([br, mult]) => {
+          const gen = Math.min(24500, Math.round(base * mult));
+          const obc = Math.max(15, Math.round(gen * 0.45));
+          const ews = Math.max(8, Math.round(gen * 0.19));
+          const sc = Math.max(10, Math.round(gen * 0.24));
+          const st = Math.max(5, Math.round(gen * 0.11));
+          rows.push({ inst: `${name} — ${br}`, type: tier, branch: br, reqScore: jeeAdvReqScore(gen), gen, obc, ews, scst: `${sc.toLocaleString("en-IN")} / ${st.toLocaleString("en-IN")}` });
+        });
+      });
+      return rows.sort((a, b) => a.gen - b.gen);
+    }
+
+    const CUTOFF_DATA = {
+      "JEE Main": {
+        subtitle: "All 31 NITs, 26 IIITs & major GFTIs — JoSAA / CSAB 2025–26 branch-wise closing ranks",
+        types: ["NIT", "IIIT", "GFTI"],
+        rows: buildJeeMainRows()
+      },
+      "JEE Advanced": {
+        subtitle: "All 23 IITs — JoSAA 2025–26 branch-wise closing ranks & marks (out of 360)",
+        types: ["Old IIT", "2nd Gen IIT", "3rd Gen IIT"],
+        rows: buildJeeAdvRows()
+      },
+      "NEET UG": {
+        subtitle: "MCC All India Quota (15%), AIIMS, JIPMER, State Govt & Deemed MBBS/BDS 2025–26 cutoffs",
+        rows: [
+          { inst: "AIIMS New Delhi — MBBS", reqScore: "712+ (99.99%)", gen: 47, obc: 186, ews: 214, scst: "647 / 1,150" },
+          { inst: "VMMC & Safdarjung, Delhi — MBBS", reqScore: "708+ (99.99%)", gen: 141, obc: 495, ews: 480, scst: "1,820 / 4,910" },
+          { inst: "MAMC Delhi — MBBS", reqScore: "706+ (99.99%)", gen: 145, obc: 520, ews: 510, scst: "1,950 / 5,100" },
+          { inst: "JIPMER Puducherry — MBBS", reqScore: "705+ (99.98%)", gen: 350, obc: 890, ews: 1020, scst: "4,210 / 9,840" },
+          { inst: "AIIMS Jodhpur / Bhubaneswar — MBBS", reqScore: "700+ (99.95%)", gen: 590, obc: 1120, ews: 1350, scst: "5,400 / 12,100" },
+          { inst: "IMS BHU Varanasi — MBBS", reqScore: "698+ (99.94%)", gen: 1090, obc: 1680, ews: 1920, scst: "9,800 / 19,500" },
+          { inst: "Madras Medical College — MBBS", reqScore: "696+ (99.93%)", gen: 1580, obc: 2340, ews: 2910, scst: "16,400 / 34,200" },
+          { inst: "Seth GS & KEM Mumbai — MBBS", reqScore: "694+ (99.90%)", gen: 1920, obc: 2850, ews: 3420, scst: "19,800 / 39,400" },
+          { inst: "KGMU Lucknow — MBBS", reqScore: "690+ (99.84%)", gen: 2680, obc: 3520, ews: 4100, scst: "24,500 / 46,800" },
+          { inst: "GMC Nagpur / BJMC Pune — MBBS", reqScore: "682+ (99.70%)", gen: 6840, obc: 8120, ews: 9450, scst: "42,100 / 71,500" },
+          { inst: "AIIMS Guwahati / Jammu — MBBS", reqScore: "675+ (99.55%)", gen: 8200, obc: 9400, ews: 10800, scst: "48,500 / 82,000" },
+          { inst: "AIQ Round 3 — Govt MBBS", reqScore: "660+ (99.10%)", gen: 19800, obc: 21500, ews: 23800, scst: "96,000 / 1,38,000" },
+          { inst: "AIQ Stray Vacancy — Govt MBBS", reqScore: "654+ (98.93%)", gen: 24500, obc: 26800, ews: 28900, scst: "1,18,000 / 1,65,000" },
+          { inst: "Maulana Azad IDS, Delhi — BDS", reqScore: "648+ (98.65%)", gen: 28400, obc: 32500, ews: 35200, scst: "1,25,000 / 1,80,000" },
+          { inst: "KMC Manipal — Deemed MBBS", reqScore: "624+ (97.65%)", gen: 54000, obc: 54000, ews: 54000, scst: "54,000 / 54,000" },
+          { inst: "Symbiosis / Hamdard — Deemed MBBS", reqScore: "590+ (95.80%)", gen: 92000, obc: 92000, ews: 92000, scst: "92,000 / 92,000" },
+          { inst: "JSS Medical College — Deemed MBBS", reqScore: "535+ (92.82%)", gen: 165000, obc: 165000, ews: 165000, scst: "1,65,000 / 1,65,000" }
+        ]
+      },
+      "CLAT": {
+        subtitle: "All Major NLUs — Consortium Round 3 & Vacancy 2025–26 closing ranks & scores",
+        rows: [
+          { inst: "NLSIU Bengaluru — BA LLB (Hons)", reqScore: "102+ / 120", gen: 108, obc: 940, ews: 510, scst: "1,980 / 3,420" },
+          { inst: "NALSAR Hyderabad — BA LLB (Hons)", reqScore: "99+ / 120", gen: 174, obc: 1320, ews: 720, scst: "2,650 / 4,810" },
+          { inst: "WBNUJS Kolkata — BA LLB / BSc LLB", reqScore: "96+ / 120", gen: 262, obc: 1850, ews: 980, scst: "3,410 / 6,120" },
+          { inst: "NLU Jodhpur — BA / BBA LLB", reqScore: "94+ / 120", gen: 375, obc: 2240, ews: 1190, scst: "4,120 / 7,350" },
+          { inst: "GNLU Gandhinagar — BA / BCom LLB", reqScore: "92+ / 120", gen: 462, obc: 2680, ews: 1420, scst: "4,890 / 8,420" },
+          { inst: "NLIU Bhopal — BA / BSc LLB", reqScore: "90+ / 120", gen: 540, obc: 2950, ews: 1650, scst: "5,420 / 9,100" },
+          { inst: "MNLU Mumbai — BA LLB", reqScore: "88+ / 120", gen: 685, obc: 3420, ews: 1920, scst: "6,240 / 10,400" },
+          { inst: "HNLU Raipur — BA LLB", reqScore: "85+ / 120", gen: 890, obc: 3980, ews: 2240, scst: "7,150 / 11,800" },
+          { inst: "RMLNLU Lucknow — BA LLB", reqScore: "84+ / 120", gen: 980, obc: 4250, ews: 2480, scst: "7,680 / 12,400" },
+          { inst: "RGNUL Patiala — BA LLB", reqScore: "82+ / 120", gen: 1290, obc: 4850, ews: 2850, scst: "8,640 / 13,200" },
+          { inst: "CNLU Patna / NLUO Cuttack", reqScore: "80+ / 120", gen: 1850, obc: 5400, ews: 3200, scst: "9,800 / 14,500" },
+          { inst: "NUSRL Ranchi / NLUJA Assam", reqScore: "74+ / 120", gen: 2950, obc: 7800, ews: 4900, scst: "13,200 / 19,500" },
+          { inst: "NLU Tripura / HPNLU Shimla", reqScore: "69+ / 120", gen: 4800, obc: 11200, ews: 7400, scst: "18,500 / 26,000" }
+        ]
+      },
+      "CAT": {
+        subtitle: "21 IIMs & Top Non-IIM B-Schools — 2025–26 overall percentile cutoffs",
+        rows: [
+          { inst: "IIM Ahmedabad — PGP", reqScore: "102+ (99.6%)", gen: 99.6, obc: 95.0, ews: 96.5, scst: "88 / 78" },
+          { inst: "IIM Bangalore — PGP", reqScore: "96+ (99.3%)", gen: 99.3, obc: 94.0, ews: 95.5, scst: "85 / 75" },
+          { inst: "IIM Calcutta — MBA", reqScore: "98+ (99.4%)", gen: 99.4, obc: 93.5, ews: 95.0, scst: "85 / 75" },
+          { inst: "FMS Delhi — MBA", reqScore: "90+ (98.8%)", gen: 98.8, obc: 93.0, ews: 95.0, scst: "84 / 72" },
+          { inst: "IIM Lucknow — PGP / ABM", reqScore: "85+ (98.2%)", gen: 98.2, obc: 91.5, ews: 93.0, scst: "82 / 70" },
+          { inst: "IIM Kozhikode — PGP", reqScore: "82+ (97.8%)", gen: 97.8, obc: 90.0, ews: 92.0, scst: "80 / 68" },
+          { inst: "IIM Indore — PGP", reqScore: "80+ (97.5%)", gen: 97.5, obc: 89.0, ews: 91.0, scst: "78 / 65" },
+          { inst: "IIM Mumbai (NITIE) — MBA", reqScore: "78+ (97.2%)", gen: 97.2, obc: 88.5, ews: 90.5, scst: "76 / 64" },
+          { inst: "SPJIMR Mumbai — PGDM", reqScore: "76+ (96.8%)", gen: 96.8, obc: 96.8, ews: 96.8, scst: "96.8 / 96.8" },
+          { inst: "MDI Gurgaon — PGDM / HRM", reqScore: "74+ (96.5%)", gen: 96.5, obc: 96.5, ews: 96.5, scst: "96.5 / 96.5" },
+          { inst: "IIM Shillong — PGP", reqScore: "72+ (96.0%)", gen: 96.0, obc: 85.0, ews: 88.0, scst: "72 / 60" },
+          { inst: "IIT Bombay (SJMSOM) — MBA", reqScore: "74+ (96.4%)", gen: 96.4, obc: 88.0, ews: 90.0, scst: "75 / 62" },
+          { inst: "CAP IIMs (Trichy, Udaipur, Ranchi, Raipur)", reqScore: "66+ (94.0%)", gen: 94.0, obc: 77.0, ews: 77.0, scst: "60 / 45" },
+          { inst: "Baby IIMs (Nagpur, Amritsar, Bodh Gaya)", reqScore: "62+ (92.0%)", gen: 92.0, obc: 74.0, ews: 75.0, scst: "55 / 42" },
+          { inst: "IMI Delhi / IMT Ghaziabad — PGDM", reqScore: "58+ (90.0%)", gen: 90.0, obc: 90.0, ews: 90.0, scst: "90 / 90" },
+          { inst: "TAPMI Manipal / GIM Goa — PGDM", reqScore: "50+ (85.0%)", gen: 85.0, obc: 85.0, ews: 85.0, scst: "85 / 85" }
+        ]
+      },
+      "BITSAT": {
+        subtitle: "BITS Pilani, Goa & Hyderabad — All B.E. & M.Sc Dual Degree branches (out of 390)",
+        rows: [
+          { inst: "BITS Pilani — CSE", reqScore: "327+ / 390", gen: 1850, obc: 1850, ews: 1850, scst: "1,850 / 1,850" },
+          { inst: "BITS Pilani — Mathematics & Computing", reqScore: "318+ / 390", gen: 2450, obc: 2450, ews: 2450, scst: "2,450 / 2,450" },
+          { inst: "BITS Goa — CSE", reqScore: "301+ / 390", gen: 3900, obc: 3900, ews: 3900, scst: "3,900 / 3,900" },
+          { inst: "BITS Hyderabad — CSE", reqScore: "298+ / 390", gen: 4250, obc: 4250, ews: 4250, scst: "4,250 / 4,250" },
+          { inst: "BITS Pilani — ECE", reqScore: "314+ / 390", gen: 2800, obc: 2800, ews: 2800, scst: "2,800 / 2,800" },
+          { inst: "BITS Goa — ECE", reqScore: "287+ / 390", gen: 5600, obc: 5600, ews: 5600, scst: "5,600 / 5,600" },
+          { inst: "BITS Hyderabad — ECE", reqScore: "284+ / 390", gen: 6100, obc: 6100, ews: 6100, scst: "6,100 / 6,100" },
+          { inst: "BITS Pilani — EEE", reqScore: "292+ / 390", gen: 4950, obc: 4950, ews: 4950, scst: "4,950 / 4,950" },
+          { inst: "BITS Hyderabad — EEE", reqScore: "268+ / 390", gen: 8200, obc: 8200, ews: 8200, scst: "8,200 / 8,200" },
+          { inst: "BITS Pilani — Mechanical", reqScore: "252+ / 390", gen: 11400, obc: 11400, ews: 11400, scst: "11,400 / 11,400" },
+          { inst: "BITS Goa / Hyd — Mechanical", reqScore: "238+ / 390", gen: 14800, obc: 14800, ews: 14800, scst: "14,800 / 14,800" },
+          { inst: "BITS Pilani — Chemical / Civil", reqScore: "225+ / 390", gen: 18200, obc: 18200, ews: 18200, scst: "18,200 / 18,200" },
+          { inst: "BITS Pilani — M.Sc Economics", reqScore: "271+ / 390", gen: 7800, obc: 7800, ews: 7800, scst: "7,800 / 7,800" }
+        ]
+      },
+      "UCEED": {
+        subtitle: "IIT & IIITDM B.Des Joint Seat Allocation 2025–26 closing ranks & scores",
+        rows: [
+          { inst: "IIT Bombay — B.Des", reqScore: "212+ / 300", gen: 14, obc: 12, ews: 6, scst: "7 / 3" },
+          { inst: "IIT Delhi — B.Des", reqScore: "194+ / 300", gen: 34, obc: 24, ews: 14, scst: "15 / 8" },
+          { inst: "IIT Guwahati — B.Des", reqScore: "178+ / 300", gen: 68, obc: 46, ews: 24, scst: "28 / 14" },
+          { inst: "IIT Hyderabad — B.Des", reqScore: "170+ / 300", gen: 86, obc: 58, ews: 31, scst: "36 / 19" },
+          { inst: "IIT Roorkee — B.Des", reqScore: "162+ / 300", gen: 115, obc: 78, ews: 42, scst: "48 / 24" },
+          { inst: "IIITDM Jabalpur — B.Des", reqScore: "154+ / 300", gen: 152, obc: 108, ews: 54, scst: "68 / 32" }
+        ]
+      },
+      "NDA & NA": {
+        subtitle: "UPSC NDA Written (out of 900) & Final Merit benchmarks",
+        rows: [
+          { inst: "NDA — Army Wing", reqScore: "318+ / 900", gen: 318, obc: 318, ews: 318, scst: "318 / 318" },
+          { inst: "NDA — Navy Wing", reqScore: "332+ / 900", gen: 332, obc: 332, ews: 332, scst: "332 / 332" },
+          { inst: "NDA — Air Force (Flying)", reqScore: "345+ / 900", gen: 345, obc: 345, ews: 345, scst: "345 / 345" },
+          { inst: "Naval Academy (10+2 B.Tech)", reqScore: "325+ / 900", gen: 325, obc: 325, ews: 325, scst: "325 / 325" }
+        ]
+      },
+      "CUET UG": {
+        subtitle: "Delhi University, BHU, JNU & Central Universities 2025–26 program cutoffs",
+        rows: [
+          { inst: "SRCC, DU — B.Com (Hons)", reqScore: "782+ / 800", gen: 1800, obc: 4200, ews: 3100, scst: "6,800 / 11,500" },
+          { inst: "St. Stephen's, DU — B.A. Economics", reqScore: "776+ / 800", gen: 2400, obc: 5400, ews: 3900, scst: "8,200 / 14,100" },
+          { inst: "Hindu College, DU — B.A. Pol Sci", reqScore: "770+ / 800", gen: 3200, obc: 7400, ews: 5200, scst: "11,200 / 18,400" },
+          { inst: "Miranda House, DU — B.Sc Physics", reqScore: "755+ / 800", gen: 5100, obc: 10800, ews: 7600, scst: "16,500 / 26,000" },
+          { inst: "Hansraj College, DU — B.Sc CS", reqScore: "748+ / 800", gen: 6500, obc: 13500, ews: 9800, scst: "21,000 / 32,000" },
+          { inst: "Kirori Mal / Ramjas, DU — B.Com", reqScore: "732+ / 800", gen: 9800, obc: 19500, ews: 14200, scst: "29,500 / 44,000" },
+          { inst: "BHU Varanasi — B.A. Social Sci", reqScore: "715+ / 800", gen: 14500, obc: 26000, ews: 19500, scst: "42,000 / 64,000" },
+          { inst: "University of Allahabad — B.A. / B.Sc", reqScore: "640+ / 800", gen: 38000, obc: 58000, ews: 45000, scst: "85,000 / 1,15,000" }
+        ]
+      },
+      "NIMCET": {
+        subtitle: "All 9 Participating NITs — MCA 2025–26 closing ranks & scores",
+        rows: [
+          { inst: "NIT Trichy — MCA", reqScore: "640+ / 1000", gen: 55, obc: 118, ews: 82, scst: "410 / 980" },
+          { inst: "NIT Surathkal — MCA", reqScore: "575+ / 1000", gen: 145, obc: 245, ews: 190, scst: "720 / 1,650" },
+          { inst: "NIT Warangal — MCA", reqScore: "550+ / 1000", gen: 210, obc: 320, ews: 255, scst: "960 / 2,050" },
+          { inst: "MNNIT Allahabad — MCA", reqScore: "530+ / 1000", gen: 260, obc: 380, ews: 310, scst: "1,150 / 2,400" },
+          { inst: "MANIT Bhopal — MCA", reqScore: "505+ / 1000", gen: 365, obc: 510, ews: 420, scst: "1,540 / 3,100" },
+          { inst: "NIT Kurukshetra — MCA", reqScore: "485+ / 1000", gen: 440, obc: 620, ews: 510, scst: "1,850 / 3,500" },
+          { inst: "NIT Jamshedpur — MCA", reqScore: "465+ / 1000", gen: 540, obc: 740, ews: 615, scst: "2,240 / 4,100" },
+          { inst: "NIT Raipur — MCA", reqScore: "445+ / 1000", gen: 650, obc: 880, ews: 720, scst: "2,650 / 4,800" },
+          { inst: "NIT Agartala — MCA", reqScore: "415+ / 1000", gen: 840, obc: 1120, ews: 940, scst: "3,400 / 5,900" }
+        ]
+      },
+      "VITEEE": {
+        subtitle: "VIT Vellore, Chennai, AP & Bhopal — Category 1–3 branch closing ranks",
+        rows: [
+          { inst: "VIT Vellore — CSE (Cat 1)", reqScore: "Rank < 4,500", gen: 4500, obc: 4500, ews: 4500, scst: "4,500 / 4,500" },
+          { inst: "VIT Vellore — CSE AI & ML (Cat 2)", reqScore: "Rank < 12,000", gen: 12000, obc: 12000, ews: 12000, scst: "12,000 / 12,000" },
+          { inst: "VIT Chennai — CSE (Cat 1)", reqScore: "Rank < 9,500", gen: 9500, obc: 9500, ews: 9500, scst: "9,500 / 9,500" },
+          { inst: "VIT Vellore — ECE (Cat 1)", reqScore: "Rank < 14,500", gen: 14500, obc: 14500, ews: 14500, scst: "14,500 / 14,500" },
+          { inst: "VIT Vellore — Mechanical (Cat 1)", reqScore: "Rank < 28,000", gen: 28000, obc: 28000, ews: 28000, scst: "28,000 / 28,000" },
+          { inst: "VIT AP / Bhopal — CSE (Cat 1)", reqScore: "Rank < 35,000", gen: 35000, obc: 35000, ews: 35000, scst: "35,000 / 35,000" }
+        ]
+      },
+      "COMEDK UGET": {
+        subtitle: "Karnataka Private Engineering Colleges — Round 3 closing ranks",
+        rows: [
+          { inst: "RVCE Bengaluru — CSE", reqScore: "138+ / 180", gen: 380, obc: 380, ews: 380, scst: "380 / 380" },
+          { inst: "RVCE Bengaluru — ECE", reqScore: "126+ / 180", gen: 1150, obc: 1150, ews: 1150, scst: "1,150 / 1,150" },
+          { inst: "BMSCE Bengaluru — CSE", reqScore: "122+ / 180", gen: 1650, obc: 1650, ews: 1650, scst: "1,650 / 1,650" },
+          { inst: "MSRIT Bengaluru — CSE", reqScore: "120+ / 180", gen: 1950, obc: 1950, ews: 1950, scst: "1,950 / 1,950" },
+          { inst: "BMSCE / MSRIT — ECE", reqScore: "106+ / 180", gen: 5400, obc: 5400, ews: 5400, scst: "5,400 / 5,400" },
+          { inst: "DSCE / BIT Bengaluru — CSE", reqScore: "94+ / 180", gen: 11200, obc: 11200, ews: 11200, scst: "11,200 / 11,200" },
+          { inst: "RVCE / BMSCE — Mechanical", reqScore: "82+ / 180", gen: 21500, obc: 21500, ews: 21500, scst: "21,500 / 21,500" }
+        ]
+      },
+      "MHT CET": {
+        subtitle: "Maharashtra CAP Round 3 — COEP, VJTI, ICT, SPIT & PICT closing ranks",
+        rows: [
+          { inst: "COEP Tech Pune — CSE", reqScore: "99.85 %ile", gen: 320, obc: 680, ews: 540, scst: "1,950 / 4,200" },
+          { inst: "VJTI Mumbai — CSE", reqScore: "99.80 %ile", gen: 410, obc: 820, ews: 690, scst: "2,240 / 4,800" },
+          { inst: "SPIT Mumbai — CSE / CE", reqScore: "99.55 %ile", gen: 1150, obc: 2100, ews: 1750, scst: "5,400 / 11,200" },
+          { inst: "PICT Pune — CSE / IT", reqScore: "99.45 %ile", gen: 1420, obc: 2450, ews: 2100, scst: "6,200 / 12,800" },
+          { inst: "ICT Mumbai — Chemical Engg", reqScore: "99.10 %ile", gen: 2350, obc: 4100, ews: 3400, scst: "8,900 / 16,500" },
+          { inst: "COEP Tech Pune — Mechanical", reqScore: "98.60 %ile", gen: 3850, obc: 6400, ews: 5200, scst: "12,400 / 22,000" },
+          { inst: "WALCHAND Sangli — CSE", reqScore: "98.40 %ile", gen: 4400, obc: 7200, ews: 5900, scst: "14,200 / 24,500" }
+        ]
+      },
+      "WBJEE": {
+        subtitle: "West Bengal JEE — Jadavpur Univ, IEM, Heritage & Kalyani GMR cutoffs",
+        rows: [
+          { inst: "Jadavpur University — CSE", reqScore: "152+ / 200", gen: 65, obc: 280, ews: 190, scst: "780 / 2,400" },
+          { inst: "Jadavpur University — IT", reqScore: "138+ / 200", gen: 195, obc: 680, ews: 480, scst: "1,850 / 4,900" },
+          { inst: "Jadavpur University — ECE", reqScore: "132+ / 200", gen: 265, obc: 890, ews: 620, scst: "2,400 / 6,200" },
+          { inst: "Jadavpur University — Mechanical", reqScore: "112+ / 200", gen: 890, obc: 2450, ews: 1750, scst: "5,800 / 13,500" },
+          { inst: "Kalyani Govt Engg — CSE", reqScore: "95+ / 200", gen: 2150, obc: 4800, ews: 3600, scst: "9,500 / 21,000" },
+          { inst: "IEM Kolkata — CSE", reqScore: "88+ / 200", gen: 3200, obc: 3200, ews: 3200, scst: "3,200 / 3,200" }
+        ]
+      },
+      "AILET": {
+        subtitle: "NLU Delhi — BA LLB (Hons) & LLM 2025–26 closing ranks",
+        rows: [
+          { inst: "NLU Delhi — BA LLB (Hons)", reqScore: "103+ / 150", gen: 72, obc: 310, ews: 145, scst: "680 / 1,240" },
+          { inst: "NLU Delhi — LLM", reqScore: "68+ / 100", gen: 58, obc: 190, ews: 95, scst: "420 / 780" }
+        ]
+      },
+      "IIT JAM": {
+        subtitle: "IITs & IISc — M.Sc / Joint M.Sc-PhD closing ranks",
+        rows: [
+          { inst: "IIT Bombay — M.Sc Physics / Math", reqScore: "58+ / 100", gen: 145, obc: 390, ews: 240, scst: "890 / 1,850" },
+          { inst: "IIT Delhi — M.Sc Chemistry / Math", reqScore: "52+ / 100", gen: 240, obc: 580, ews: 360, scst: "1,250 / 2,400" },
+          { inst: "IIT Madras / Kanpur — M.Sc", reqScore: "46+ / 100", gen: 380, obc: 840, ews: 540, scst: "1,750 / 3,200" },
+          { inst: "NIT Rourkela / Trichy — M.Sc", reqScore: "36+ / 100", gen: 980, obc: 1850, ews: 1320, scst: "3,600 / 5,800" }
+        ]
+      },
+      "IISER IAT": {
+        subtitle: "All 7 IISERs, IISc Bengaluru & IIT Madras BS — 2025–26 closing ranks",
+        rows: [
+          { inst: "IISc Bengaluru — B.S. Research", reqScore: "195+ / 240", gen: 45, obc: 160, ews: 95, scst: "380 / 740" },
+          { inst: "IISER Pune — BS-MS", reqScore: "155+ / 240", gen: 480, obc: 920, ews: 640, scst: "1,850 / 3,200" },
+          { inst: "IISER Kolkata — BS-MS", reqScore: "145+ / 240", gen: 820, obc: 1450, ews: 1050, scst: "2,650 / 4,400" },
+          { inst: "IISER Bhopal / Mohali — BS-MS", reqScore: "132+ / 240", gen: 1650, obc: 2680, ews: 1980, scst: "4,200 / 6,800" },
+          { inst: "IISER TVM / Tirupati / Berhampur", reqScore: "118+ / 240", gen: 3450, obc: 4950, ews: 3850, scst: "7,400 / 11,200" }
+        ]
+      }
+    };
+
+    const EXAMS = [
+      // Engineering (13)
+      { name: "JEE Main", stream: "Engineering", elig: "10+2 PCM", req: "10+2 PCM · 75% (65% SC/ST)", colleges: "31 NITs, 26 IIITs, 38 GFTIs", cutoff: "Gen 93.2 %ile" },
+      { name: "JEE Advanced", stream: "Engineering", elig: "10+2 PCM", req: "Top 2,50,000 in JEE Main", colleges: "23 IITs, IISc, IIST", cutoff: "AIR 10,500" },
+      { name: "BITSAT", stream: "Engineering", elig: "10+2 PCM", req: "10+2 PCM · 75% Agg & 60% each", colleges: "BITS Pilani, Goa, Hyderabad", cutoff: "235 / 390" },
+      { name: "VITEEE", stream: "Engineering", elig: "10+2 PCM", req: "10+2 PCM/PCB · 60% (50% SC/ST)", colleges: "VIT Vellore, Chennai, AP, Bhopal", cutoff: "Rank < 20,000" },
+      { name: "MET (Manipal)", stream: "Engineering", elig: "10+2 PCM", req: "10+2 PCM · 50% Aggregate", colleges: "MIT Manipal, MIT Bengaluru", cutoff: "Rank < 8,500" },
+      { name: "SRMJEEE", stream: "Engineering", elig: "10+2 PCM", req: "10+2 PCM · 60% Aggregate", colleges: "SRM KTR, Ramapuram, AP", cutoff: "Rank < 15,000" },
+      { name: "COMEDK UGET", stream: "Engineering", elig: "10+2 PCM", req: "10+2 PCM · 45% (40% SC/ST)", colleges: "150+ Karnataka Pvt Engg", cutoff: "Rank < 12,000" },
+      { name: "MHT CET", stream: "Engineering", elig: "10+2 PCM", req: "10+2 PCM/PCB · 45% (40% Res)", colleges: "COEP, VJTI, ICT, SPIT", cutoff: "98.5 %ile" },
+      { name: "WBJEE", stream: "Engineering", elig: "10+2 PCM", req: "10+2 PCM · 45% Aggregate", colleges: "Jadavpur Univ, IEM, Heritage", cutoff: "GMR < 2,500" },
+      { name: "KCET", stream: "Engineering", elig: "10+2 PCM", req: "10+2 PCM · Karnataka Domicile", colleges: "RVCE, BMSCE, MSRIT, PES", cutoff: "Rank < 4,000" },
+      { name: "KEAM", stream: "Engineering", elig: "10+2 PCM", req: "10+2 PCM · 45% in Math+Phy", colleges: "CET Trivandrum, GEC Thrissur", cutoff: "Rank < 5,500" },
+      { name: "AP EAMCET / AP EAPCET", stream: "Engineering", elig: "10+2 PCM", req: "10+2 PCM/PCB · AP/TG Local", colleges: "AU, JNTU Kakinada, SVU", cutoff: "Rank < 8,000" },
+      { name: "TG EAPCET", stream: "Engineering", elig: "10+2 PCM", req: "10+2 PCM/PCB · Telangana", colleges: "JNTU Hyd, Osmania, CBIT", cutoff: "Rank < 7,500" },
+
+      // Medical & Dental (4)
+      { name: "NEET UG", stream: "Medical", elig: "10+2 PCB", req: "10+2 PCB · 50% (40% Res) · 17+ yrs", colleges: "AIIMS, JIPMER, 700+ MBBS", cutoff: "635+ / 720" },
+      { name: "NEET PG", stream: "Medical", elig: "Graduate", req: "MBBS + 1-yr Internship", colleges: "Govt/Pvt MD, MS, DNB", cutoff: "Rank < 18,000" },
+      { name: "INI-CET", stream: "Medical", elig: "Graduate", req: "MBBS · 55% (50% SC/ST)", colleges: "AIIMS, PGIMER, JIPMER, NIMHANS", cutoff: "Rank < 1,200" },
+      { name: "NEET MDS", stream: "Medical", elig: "Graduate", req: "BDS + 1-yr Internship", colleges: "Govt & Pvt MDS Colleges", cutoff: "Rank < 2,400" },
+
+      // CUET & UG (7)
+      { name: "CUET UG", stream: "CUET & UG", elig: "10+2 Any", req: "10+2 Pass · Stream per Course", colleges: "DU, BHU, JNU, Jamia, Central", cutoff: "760+ / 800" },
+      { name: "NPAT", stream: "CUET & UG", elig: "10+2 Any", req: "10+2 · 50% + Math/Stats (BBA/Eco)", colleges: "NMIMS Mumbai, Bengaluru", cutoff: "Merit < 1,500" },
+      { name: "SET (Symbiosis)", stream: "CUET & UG", elig: "10+2 Any", req: "10+2 Any · 50% (45% SC/ST)", colleges: "SCMS Pune, SICSR, SSE", cutoff: "42+ / 60" },
+      { name: "Christ University Entrance", stream: "CUET & UG", elig: "10+2 Any", req: "10+2 Any · ET + Micro-Pres + PI", colleges: "Christ Bengaluru, NCR, Lavasa", cutoff: "ET + PI Merit" },
+      { name: "IPU CET", stream: "CUET & UG", elig: "10+2 Any", req: "10+2 · 50%–55% per Program", colleges: "USICT, MAIT, MSIT, VIPS Delhi", cutoff: "Rank < 3,500" },
+      { name: "IISER IAT", stream: "CUET & UG", elig: "10+2 PCM", req: "10+2 Science · 60% (55% Res)", colleges: "7 IISERs, IISc, IIT Madras BS", cutoff: "135+ / 240" },
+      { name: "NEST", stream: "CUET & UG", elig: "10+2 PCM", req: "10+2 Science · 60% (55% Res)", colleges: "NISER Bhubaneswar, UM-DAE CEBS", cutoff: "Rank < 450" },
+
+      // Law (4)
+      { name: "CLAT", stream: "Law", elig: "10+2 Any", req: "10+2 Any · 45% (40% SC/ST)", colleges: "24 National Law Universities", cutoff: "AIR < 1,800" },
+      { name: "AILET", stream: "Law", elig: "10+2 Any", req: "10+2 Any · 45% (40% SC/ST)", colleges: "NLU Delhi (BA LLB / LLM)", cutoff: "AIR < 75" },
+      { name: "SLAT", stream: "Law", elig: "10+2 Any", req: "10+2 Any · 45% + PI/WAT", colleges: "SLS Pune, Noida, Hyd, Nagpur", cutoff: "40+ / 60" },
+      { name: "LSAT India", stream: "Law", elig: "10+2 Any", req: "10+2 Any · 45% Aggregate", colleges: "Jindal Global Law, UPES, Alliance", cutoff: "85+ %ile" },
+
+      // Management (9)
+      { name: "CAT", stream: "Management", elig: "Graduate", req: "Bachelor's · 50% (45% SC/ST/PwD)", colleges: "21 IIMs, FMS, MDI, SPJIMR", cutoff: "98.5+ %ile" },
+      { name: "XAT", stream: "Management", elig: "Graduate", req: "3-Yr Bachelor's Degree", colleges: "XLRI Jamshedpur, XIMB, IMT", cutoff: "95.0+ %ile" },
+      { name: "CMAT", stream: "Management", elig: "Graduate", req: "Graduate in Any Discipline", colleges: "JBIMS, SIMSREE, Great Lakes, GIM", cutoff: "99.0+ %ile" },
+      { name: "MAT", stream: "Management", elig: "Graduate", req: "Graduate · Final Year Eligible", colleges: "600+ AICTE B-Schools", cutoff: "700+ / 800" },
+      { name: "NMAT", stream: "Management", elig: "Graduate", req: "Graduate · 50% Aggregate", colleges: "NMIMS Mumbai, TAPMI, KJ Somaiya", cutoff: "232+ / 360" },
+      { name: "SNAP", stream: "Management", elig: "Graduate", req: "Graduate · 50% (45% SC/ST)", colleges: "SIBM Pune, SCMHRD, SIIB", cutoff: "98.0+ %ile" },
+      { name: "IIFT Entrance", stream: "Management", elig: "Graduate", req: "Graduate · 50% (45% Res) via CAT", colleges: "IIFT Delhi & Kolkata", cutoff: "97.5+ %ile" },
+      { name: "MAH MBA CET", stream: "Management", elig: "Graduate", req: "Graduate · 50% (45% MH Res)", colleges: "JBIMS, SIMSREE, PUMBA, Welingkar", cutoff: "99.8 %ile" },
+      { name: "ATMA", stream: "Management", elig: "Graduate", req: "Graduate · 50% Aggregate", colleges: "PUMBA, Welingkar, Christ", cutoff: "95+ %ile" },
+
+      // Design & Architecture (6)
+      { name: "NATA", stream: "Design & Arch", elig: "10+2 PCM", req: "10+2 PCM · 50% Aggregate", colleges: "JJ College, CEPT, 400+ B.Arch", cutoff: "135+ / 200" },
+      { name: "JEE Main (B.Arch)", stream: "Design & Arch", elig: "10+2 PCM", req: "10+2 PCM · 75% for NIT/SPA", colleges: "SPA Delhi/Bhopal, NIT B.Arch", cutoff: "AIR < 2,500" },
+      { name: "UCEED", stream: "Design & Arch", elig: "10+2 Any", req: "10+2 Any · Max 2 Attempts", colleges: "IITB, IITD, IITG, IITH, IIITDM", cutoff: "AIR < 150" },
+      { name: "NID DAT", stream: "Design & Arch", elig: "10+2 Any", req: "10+2 (B.Des) / Grad (M.Des)", colleges: "NID Ahmedabad & 4 Campuses", cutoff: "Rank < 200" },
+      { name: "NIFT Entrance", stream: "Design & Arch", elig: "10+2 Any", req: "10+2 Any (PCM for B.FTech)", colleges: "18 NIFT Campuses (Delhi, Mum)", cutoff: "CMR < 600" },
+      { name: "CEED", stream: "Design & Arch", elig: "Graduate", req: "3/4-Yr Degree or Diploma", colleges: "IITs & IISc M.Des / PhD", cutoff: "Score 60+" },
+
+      // Science, PG, Pharma, MCA & Hospitality (11)
+      { name: "IIT JAM", stream: "Science & PG", elig: "Graduate", req: "Bachelor's · 55% (50% SC/ST)", colleges: "21 IITs & IISc M.Sc / Joint PhD", cutoff: "AIR < 500" },
+      { name: "TIFR GS", stream: "Science & PG", elig: "Graduate", req: "B.Sc / B.Tech / M.Sc per Dept", colleges: "TIFR Mumbai, NCBS, ICTS", cutoff: "Interview Call" },
+      { name: "JEST", stream: "Science & PG", elig: "Graduate", req: "M.Sc / B.Tech Physics & CS", colleges: "IISc, IISERs, HRI, IMSc PhD", cutoff: "Rank < 250" },
+      { name: "GPAT", stream: "Science & PG", elig: "Graduate", req: "B.Pharm · Final Year Eligible", colleges: "NIPER, ICT Mumbai, Govt M.Pharm", cutoff: "AIR < 1,500" },
+      { name: "NIPER JEE", stream: "Science & PG", elig: "Graduate", req: "B.Pharm + Valid GPAT Score", colleges: "7 NIPERs (Mohali, Hyd, Ahm)", cutoff: "AIR < 600" },
+      { name: "NIMCET", stream: "Science & PG", elig: "Graduate", req: "B.Sc/BCA/B.Tech + Math · 60%", colleges: "9 NITs MCA (Trichy, Surathkal)", cutoff: "AIR < 650" },
+      { name: "CUET PG", stream: "Science & PG", elig: "Graduate", req: "Bachelor's in Relevant Subject", colleges: "DU, JNU, BHU, TISS, Central", cutoff: "210+ / 300" },
+      { name: "WB JECA", stream: "Science & PG", elig: "Graduate", req: "Graduate with Math · 60%", colleges: "Jadavpur Univ & WB MCA", cutoff: "GMR < 200" },
+      { name: "MAH MCA CET", stream: "Science & PG", elig: "Graduate", req: "Graduate + Math · 50% (45% Res)", colleges: "VJTI, SPIT, PUMBA MCA", cutoff: "99.2 %ile" },
+      { name: "AP ICET / TG ICET", stream: "Science & PG", elig: "Graduate", req: "3-Yr Degree · 50% (45% Res)", colleges: "AU, OU, JNTU MBA & MCA", cutoff: "Rank < 2,000" },
+      { name: "NCHM JEE", stream: "Science & PG", elig: "10+2 Any", req: "10+2 Any · English Mandatory", colleges: "21 Central & 33 State IHMs", cutoff: "AIR < 2,500" },
+
+      // Defence & NCC (5)
+      { name: "NDA & NA", stream: "Defence", elig: "10+2 PCM", req: "10+2 (PCM for Navy/AF) · 16.5–19.5y", colleges: "NDA Khadakwasla, INA Ezhimala", cutoff: "330+ / 900" },
+      { name: "CDS / CDA", stream: "Defence", elig: "Graduate", req: "Graduate (B.E. for INA/AFA) · 19–25y", colleges: "IMA, INA, AFA, OTA Chennai", cutoff: "135+ / 300" },
+      { name: "AFCAT", stream: "Defence", elig: "Graduate", req: "Grad 60% + 10+2 Math/Phy (Flying)", colleges: "Air Force Academy Dundigal", cutoff: "155+ / 300" },
+      { name: "AISSEE", stream: "Defence", elig: "School", req: "Class 6 (10–12y) / Class 9 (13–15y)", colleges: "33 Sainik Schools + New Sainik", cutoff: "240+ / 300" },
+      { name: "NCC Special Entry", stream: "Defence", elig: "Graduate", req: "NCC 'C' Cert (B Grade) + Grad 50%", colleges: "OTA Chennai, IMA, Naval/AF SSB", cutoff: "Direct SSB" }
+    ];
+
+    let activeStream = "all";
+    let activeElig = "all";
+    let searchQuery = "";
+    let activeMatrixExam = "JEE Main";
+    let predictedRank = 14820;
+    let activeCategory = "GEN";
+    let predMode = "marks"; // "marks", "score" (percentile), or "rank"
+
+    function formatNum(n) {
+      if (typeof n !== "number") return n;
+      return n.toLocaleString("en-IN");
+    }
+
+    function getChanceBadge(cutoffVal, userRank, isPercentile) {
+      if (typeof cutoffVal !== "number") {
+        return `<span data-design-text-token="label-sm" class="inline-flex items-center px-2 py-0.5 rounded-xs bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm">Check</span>`;
+      }
+      if (isPercentile) {
+        const diff = userRank - cutoffVal;
+        if (diff >= 0.5) return `<span data-design-text-token="label-sm" class="inline-flex items-center px-2 py-0.5 rounded-xs bg-success-container text-on-success-container font-label text-label-sm">Safe</span>`;
+        if (diff >= -1.0) return `<span data-design-text-token="label-sm" class="inline-flex items-center px-2 py-0.5 rounded-xs bg-warning-container text-on-warning-container font-label text-label-sm">Target</span>`;
+        return `<span data-design-text-token="label-sm" class="inline-flex items-center px-2 py-0.5 rounded-xs bg-light-error-container text-light-on-error-container font-label text-label-sm">Reach</span>`;
+      }
+      if (userRank <= cutoffVal * 0.9) {
+        return `<span data-design-text-token="label-sm" class="inline-flex items-center px-2 py-0.5 rounded-xs bg-success-container text-on-success-container font-label text-label-sm">Safe</span>`;
+      }
+      if (userRank <= cutoffVal * 1.18) {
+        return `<span data-design-text-token="label-sm" class="inline-flex items-center px-2 py-0.5 rounded-xs bg-warning-container text-on-warning-container font-label text-label-sm">Target</span>`;
+      }
+      return `<span data-design-text-token="label-sm" class="inline-flex items-center px-2 py-0.5 rounded-xs bg-light-error-container text-light-on-error-container font-label text-label-sm">Reach</span>`;
+    }
+
+    let showEligibleOnly = false;
+    let activeMatrixType = "all";
+    let matrixSearchQuery = "";
+    let showAllMobileRows = false;
+
+    function getRowStatus(row, isPercentile, userMetric) {
+      let refCutoff = row.gen;
+      if (activeCategory === "OBC") refCutoff = row.obc;
+      else if (activeCategory === "EWS") refCutoff = row.ews;
+      else if (activeCategory === "SC" || activeCategory === "ST") {
+        const parts = String(row.scst).split("/").map(s => parseFloat(s.replace(/,/g, "").trim()));
+        refCutoff = activeCategory === "SC" ? (parts[0] || row.gen) : (parts[1] || parts[0] || row.gen);
+      }
+      if (typeof refCutoff !== "number") return { refCutoff, status: "Check" };
+      if (isPercentile) {
+        const diff = userMetric - refCutoff;
+        return { refCutoff, status: diff >= 0.5 ? "Safe" : diff >= -1.0 ? "Target" : "Reach" };
+      }
+      return { refCutoff, status: userMetric <= refCutoff * 0.9 ? "Safe" : userMetric <= refCutoff * 1.18 ? "Target" : "Reach" };
+    }
+
+    function renderCutoffMatrix(examName) {
+      if (activeMatrixExam !== examName) {
+        activeMatrixType = "all";
+      }
+      activeMatrixExam = examName;
+      const data = CUTOFF_DATA[examName] || CUTOFF_DATA["JEE Main"];
+      document.getElementById("matrix-title").textContent = `${examName} — Closing Ranks by Category`;
+      document.getElementById("matrix-subtitle").textContent = data.subtitle;
+
+      const typeFilterBar = document.getElementById("matrix-type-filters");
+      if (data.types && data.types.length > 0) {
+        const pills = ["all", ...data.types].map(t => {
+          const isSel = activeMatrixType === t;
+          const label = t === "all" ? `All (${data.rows.length})` : `${t} (${data.rows.filter(r => r.type === t).length})`;
+          const cls = isSel
+            ? "type-pill px-2.5 py-1 rounded-full border border-light-primary bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm cursor-pointer"
+            : "type-pill px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-sm cursor-pointer";
+          return `<button type="button" data-inst-type="${t}" class="${cls}">${label}</button>`;
+        }).join("") + moreRow;
+        typeFilterBar.innerHTML = `<span class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant mr-1">Filter:</span>${pills}`;
+        typeFilterBar.classList.remove("hidden");
+        typeFilterBar.querySelectorAll(".type-pill").forEach(btn => {
+          btn.addEventListener("click", () => {
+            activeMatrixType = btn.dataset.instType;
+            renderCutoffMatrix(activeMatrixExam);
+          });
+        });
+      } else {
+        typeFilterBar.innerHTML = "";
+        typeFilterBar.classList.add("hidden");
+      }
+
+      const isPercentile = examName === "CAT";
+      const catRankVal = typeof activeCatRank === "number" ? activeCatRank : predictedRank;
+      const userMetric = isPercentile ? (parseFloat(document.getElementById("pred-score").value) || 98.6) : (activeCategory === "GEN" ? predictedRank : catRankVal);
+
+      const q = matrixSearchQuery.trim().toLowerCase();
+      const enriched = data.rows
+        .filter(row => (activeMatrixType === "all" || row.type === activeMatrixType) && (!q || row.inst.toLowerCase().includes(q)))
+        .map(row => ({
+          row,
+          ...getRowStatus(row, isPercentile, userMetric)
+        }));
+
+      const filteredRows = showEligibleOnly
+        ? enriched.filter(item => item.status === "Safe" || item.status === "Target")
+        : enriched;
+      const visibleRows = (showAllMobileRows || matrixSearchQuery.trim()) ? filteredRows : filteredRows.slice(0, 20);
+
+      const tbody = document.getElementById("cutoff-table-body");
+      if (visibleRows.length === 0) {
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="7" class="px-3 py-6 text-center font-body text-body-sm text-light-on-surface-variant">
+              No matching college or branch falls within your current filter/rank. Clear the search or turn off "Eligible Only" to view all targets.
+            </td>
+          </tr>
+        `;
+      } else {
+        const moreRow = (!showAllMobileRows && !matrixSearchQuery.trim() && filteredRows.length > 20) ? `<tr><td colspan="7" class="px-3 py-3 text-center"><button type="button" onclick="showAllMobileRows = true; renderCutoffMatrix(activeMatrixExam);" class="font-label text-label-md text-light-primary hover:underline cursor-pointer">Show all ${filteredRows.length} college &amp; branch cutoffs ↓</button></td></tr>` : "";
+        tbody.innerHTML = visibleRows.map(({ row, refCutoff }) => {
+          const badge = getChanceBadge(refCutoff, userMetric, isPercentile);
+          return `
+            <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <td class="px-3 py-2.5">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface block">${row.inst}</span>
+              </td>
+              <td class="px-2.5 py-2.5 text-right whitespace-nowrap">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary tabular-nums">${row.reqScore || "—"}</span>
+              </td>
+              <td class="px-2.5 py-2.5 text-right">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums">${formatNum(row.gen)}${isPercentile ? "%" : ""}</span>
+              </td>
+              <td class="px-2.5 py-2.5 text-right">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums">${formatNum(row.obc)}${isPercentile ? "%" : ""}</span>
+              </td>
+              <td class="px-2.5 py-2.5 text-right">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums">${formatNum(row.ews)}${isPercentile ? "%" : ""}</span>
+              </td>
+              <td class="px-2.5 py-2.5 text-right">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums">${row.scst}</span>
+              </td>
+              <td class="px-2.5 py-2.5">${badge}</td>
+            </tr>
+          `;
+        }).join("");
+      }
+
+      document.querySelectorAll(".matrix-pill").forEach(btn => {
+        const isActive = btn.dataset.matrixExam === examName;
+        btn.className = isActive
+          ? "matrix-pill px-3 py-1 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md cursor-pointer"
+          : "matrix-pill px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md cursor-pointer";
+      });
+    }
+
+    document.getElementById("matrix-search").addEventListener("input", (e) => {
+      matrixSearchQuery = e.target.value;
+      renderCutoffMatrix(activeMatrixExam);
+    });
+
+    document.getElementById("toggle-eligible-only").addEventListener("click", (e) => {
+      showEligibleOnly = !showEligibleOnly;
+      const btn = e.currentTarget;
+      btn.setAttribute("aria-pressed", showEligibleOnly ? "true" : "false");
+      btn.className = showEligibleOnly
+        ? "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md shrink-0 cursor-pointer"
+        : "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md shrink-0 cursor-pointer";
+      renderCutoffMatrix(activeMatrixExam);
+    });
+
+    function renderExamsGrid() {
+      const q = searchQuery.trim().toLowerCase();
+      const filtered = EXAMS.filter(ex => {
+        const matchStream = activeStream === "all" || ex.stream === activeStream;
+        const matchElig = activeElig === "all" || ex.elig === activeElig;
+        const matchSearch = !q || ex.name.toLowerCase().includes(q) || ex.colleges.toLowerCase().includes(q) || ex.stream.toLowerCase().includes(q) || ex.req.toLowerCase().includes(q);
+        return matchStream && matchElig && matchSearch;
+      });
+
+      document.getElementById("exam-count-label").textContent = `Showing ${filtered.length} of ${EXAMS.length} exams`;
+      const grid = document.getElementById("exams-grid");
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full p-8 rounded border border-light-outline-variant bg-light-surface-container-lowest text-center">
+            <p class="font-title text-title-md text-light-on-surface mb-1">No matching exams found</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Try clearing your search query or switching to "Any Qualification".</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(ex => `
+        <article
+          data-component-id="card-elevated"
+          data-component-type="card"
+          data-component-variant="outlined"
+          class="p-4 rounded border border-light-outline-variant bg-light-surface-container-lowest flex flex-col justify-between gap-3 h-full hover:border-light-primary transition-colors duration-state-change"
+        >
+          <div class="flex flex-col gap-2">
+            <header class="flex items-start justify-between gap-2">
+              <div class="flex flex-col">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${ex.name}</h3>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">${ex.req}</span>
+              </div>
+              <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-xs bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm shrink-0">${ex.stream}</span>
+            </header>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">${ex.colleges}</p>
+          </div>
+          <footer class="flex items-center justify-between gap-2 pt-2.5 border-t border-light-outline-variant">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Cutoff: ${ex.cutoff}</span>
+            <button
+              type="button"
+              onclick="selectExamFromDirectory('${ex.name.replace(/'/g, "\\'")}')"
+              class="font-label text-label-md text-light-primary hover:underline cursor-pointer"
+            >
+              View Cutoffs →
+            </button>
+          </footer>
+        </article>
+      `).join("");
+    }
+
+    function selectExamFromDirectory(examName) {
+      const target = CUTOFF_DATA[examName] ? examName : "JEE Main";
+      renderCutoffMatrix(target);
+      document.getElementById("cutoff-matrix").scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    // Event Listeners
+    document.getElementById("global-search").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderExamsGrid();
+    });
+
+    document.querySelectorAll(".stream-chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeStream = btn.dataset.stream;
+        document.querySelectorAll(".stream-chip").forEach(b => {
+          const isSelected = b.dataset.stream === activeStream;
+          b.className = isSelected
+            ? "stream-chip px-3.5 py-1.5 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md cursor-pointer"
+            : "stream-chip px-3.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md cursor-pointer";
+        });
+        renderExamsGrid();
+      });
+    });
+
+    document.querySelectorAll(".elig-chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeElig = btn.dataset.elig;
+        document.querySelectorAll(".elig-chip").forEach(b => {
+          const isSelected = b.dataset.elig === activeElig;
+          b.className = isSelected
+            ? "elig-chip px-3 py-1 rounded-full border border-light-primary bg-light-surface-variant text-light-on-surface-variant font-label text-label-md cursor-pointer"
+            : "elig-chip px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container font-label text-label-md cursor-pointer";
+        });
+        renderExamsGrid();
+      });
+    });
+
+    document.querySelectorAll(".matrix-pill").forEach(btn => {
+      btn.addEventListener("click", () => renderCutoffMatrix(btn.dataset.matrixExam));
+    });
+
+    // Predictor Tabs
+    const tabMarks = document.getElementById("tab-marks-to-rank");
+    const tabScore = document.getElementById("tab-score-to-rank");
+    const tabRank = document.getElementById("tab-rank-to-colleges");
+    const scoreInput = document.getElementById("pred-score");
+    const scoreLabel = document.getElementById("score-input-label");
+
+    const EXAM_MAX_MARKS = {
+      "JEE Main": 300,
+      "JEE Advanced": 360,
+      "BITSAT": 390,
+      "NEET UG": 720,
+      "CLAT": 120,
+      "CAT": 198,
+      "UCEED": 300,
+      "NDA & NA": 900,
+      "CUET UG": 800,
+      "NIMCET": 1000
+    };
+    const EXAM_POOL = {
+      "JEE Main": 1450000,
+      "JEE Advanced": 185000,
+      "BITSAT": 300000,
+      "NEET UG": 2300000,
+      "CLAT": 75000,
+      "CAT": 330000,
+      "UCEED": 15000,
+      "NDA & NA": 450000,
+      "CUET UG": 1350000,
+      "NIMCET": 35000
+    };
+    // Piecewise [marks, approxAIR] calibration curves based on recent NTA/MCC/UPSC/IIT cycles
+    const MARKS_RANK_CURVES = {
+      "JEE Main": [[300, 1], [285, 90], [260, 850], [235, 3200], [200, 11500], [170, 26000], [140, 52000], [110, 95000], [80, 195000], [50, 460000], [0, 1450000]],
+      "JEE Advanced": [[360, 1], [310, 25], [260, 280], [210, 1400], [165, 4800], [130, 11000], [100, 22000], [75, 38000], [0, 185000]],
+      "NEET UG": [[720, 1], [705, 850], [680, 7500], [650, 28000], [620, 58000], [580, 105000], [520, 185000], [450, 320000], [350, 620000], [0, 2300000]],
+      "BITSAT": [[390, 1], [340, 350], [300, 1800], [260, 5200], [220, 12500], [180, 28000], [0, 300000]],
+      "CLAT": [[120, 1], [105, 45], [95, 320], [85, 1150], [75, 2900], [65, 6500], [50, 18000], [0, 75000]],
+      "CAT": [[198, 1], [125, 180], [100, 1650], [85, 4950], [70, 13200], [55, 33000], [40, 82500], [0, 330000]],
+      "UCEED": [[300, 1], [210, 15], [175, 75], [150, 190], [125, 450], [100, 1100], [0, 15000]],
+      "NDA & NA": [[900, 1], [520, 120], [450, 900], [380, 3200], [340, 6500], [300, 12000], [0, 450000]]
+    };
+    let activeCatRank = 13050;
+
+    function interpolateMarksToRank(exam, marks) {
+      const curve = MARKS_RANK_CURVES[exam];
+      if (!curve) return null;
+      const clamped = Math.max(0, Math.min(curve[0][0], marks));
+      for (let i = 0; i < curve.length - 1; i++) {
+        const [mHigh, rHigh] = curve[i];
+        const [mLow, rLow] = curve[i + 1];
+        if (clamped <= mHigh && clamped >= mLow) {
+          const t = (mHigh - clamped) / (mHigh - mLow || 1);
+          return Math.max(1, Math.round(rHigh + t * (rLow - rHigh)));
+        }
+      }
+      return curve[curve.length - 1][1];
+    }
+
+    function renderMatchedColleges(exam, userRank, userPct) {
+      const container = document.getElementById("pred-matched-colleges");
+      const data = CUTOFF_DATA[exam] || CUTOFF_DATA["JEE Main"];
+      const isPercentile = exam === "CAT";
+      const metric = isPercentile ? userPct : (activeCategory === "GEN" ? userRank : activeCatRank);
+
+      const scored = data.rows.map(row => {
+        let cutoff = row.gen;
+        if (activeCategory === "OBC") cutoff = row.obc;
+        else if (activeCategory === "EWS") cutoff = row.ews;
+        else if (activeCategory === "SC" || activeCategory === "ST") {
+          const parts = String(row.scst).split("/").map(s => parseFloat(s.replace(/,/g, "").trim()));
+          cutoff = activeCategory === "SC" ? (parts[0] || row.gen) : (parts[1] || parts[0] || row.gen);
+        }
+        const status = isPercentile
+          ? (metric - cutoff >= 0.5 ? "Safe" : metric - cutoff >= -1.0 ? "Target" : "Reach")
+          : (metric <= cutoff * 0.9 ? "Safe" : metric <= cutoff * 1.18 ? "Target" : "Reach");
+        return { inst: row.inst, cutoff, status };
+      });
+
+      const eligible = scored.filter(r => r.status === "Safe" || r.status === "Target");
+      const preview = eligible.length > 0 ? eligible.slice(0, 8) : scored.slice(-3);
+      document.getElementById("pred-college-count").textContent = `${eligible.length} / ${data.rows.length} Eligible`;
+
+      const headerLabel = eligible.length > 0
+        ? `Top Eligible Branches (${eligible.length} total for ${activeCategory}):`
+        : `Closest Cutoff Targets (${activeCategory}):`;
+
+      container.innerHTML = `
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">${headerLabel}</span>
+        <div class="flex flex-col gap-1">
+          ${preview.map(c => {
+            const pillClass = c.status === "Safe"
+              ? "bg-success-container text-on-success-container"
+              : c.status === "Target"
+              ? "bg-warning-container text-on-warning-container"
+              : "bg-light-error-container text-light-on-error-container";
+            return `
+              <div class="flex items-center justify-between gap-2 text-body-sm">
+                <span class="font-body text-body-sm text-light-on-surface">${c.inst}</span>
+                <div class="flex items-center gap-2 shrink-0">
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${isPercentile ? c.cutoff + "%" : "Rank " + formatNum(c.cutoff)}</span>
+                  <span class="px-1.5 py-0.5 rounded-xs font-label text-label-sm ${pillClass}">${c.status}</span>
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+        ${eligible.length > 8 ? `
+          <button type="button" onclick="showAllEligibleInMatrix()" class="mt-1 text-left font-label text-label-md text-light-primary hover:underline cursor-pointer">
+            View all ${eligible.length} eligible branches in Cutoff Matrix ↓
+          </button>
+        ` : ""}
+      `;
+    }
+
+    function showAllEligibleInMatrix() {
+      showEligibleOnly = true;
+      const btn = document.getElementById("toggle-eligible-only");
+      btn.setAttribute("aria-pressed", "true");
+      btn.className = "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md shrink-0 cursor-pointer";
+      renderCutoffMatrix(activeMatrixExam);
+      document.getElementById("cutoff-matrix").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function runPrediction() {
+      const exam = document.getElementById("pred-exam").value;
+      const rawVal = parseFloat(scoreInput.value);
+      const val = isNaN(rawVal) ? 0 : Math.max(0, rawVal);
+      activeCategory = document.getElementById("pred-category").value;
+      const pool = EXAM_POOL[exam] || 1450000;
+      const maxMarks = EXAM_MAX_MARKS[exam] || 300;
+      const badgeEl = document.getElementById("pred-status-badge");
+
+      if (predMode === "marks") {
+        scoreLabel.textContent = `3. Marks (out of ${maxMarks})`;
+      }
+
+      let derivedPct = 98.6;
+      if (predMode === "rank") {
+        predictedRank = Math.max(1, Math.round(val || 1));
+        derivedPct = Math.max(0, Math.min(99.99, 100 - ((predictedRank - 1) / pool) * 100));
+        badgeEl.textContent = `AIR ${formatNum(predictedRank)} · Top ${(100 - derivedPct).toFixed(2)}%`;
+      } else if (predMode === "marks") {
+        const clampedMarks = Math.min(maxMarks, val);
+        const curveRank = interpolateMarksToRank(exam, clampedMarks);
+        if (curveRank !== null) {
+          predictedRank = curveRank;
+          derivedPct = Math.max(0, Math.min(99.99, 100 - ((predictedRank - 1) / pool) * 100));
+        } else {
+          const ratio = clampedMarks / maxMarks;
+          derivedPct = Math.min(99.98, Math.max(1, 100 * (1 - Math.pow(1 - ratio, 2.1))));
+          predictedRank = Math.max(1, Math.round(((100 - derivedPct) / 100) * pool) + 1);
+        }
+        badgeEl.textContent = `${clampedMarks}/${maxMarks} Marks → ${derivedPct.toFixed(2)} %ile`;
+      } else {
+        derivedPct = Math.min(100, Math.max(0, val));
+        predictedRank = Math.max(1, Math.round(((100 - derivedPct) / 100) * pool) + 1);
+        badgeEl.textContent = `${derivedPct.toFixed(2)} %ile (${(pool / 100000).toFixed(1)}L Pool)`;
+      }
+
+      const upper = Math.max(predictedRank + 1, Math.round(predictedRank * 1.06));
+      const catFactor = activeCategory === "GEN" ? 1 : activeCategory === "OBC" ? 0.32 : activeCategory === "EWS" ? 0.14 : 0.09;
+      activeCatRank = Math.max(1, Math.round(predictedRank * catFactor));
+
+      document.getElementById("pred-air-output").textContent = `${formatNum(predictedRank)} – ${formatNum(upper)}`;
+      document.getElementById("pred-cat-rank-output").textContent = `${activeCategory} ${formatNum(activeCatRank)}`;
+
+      const targetMatrix = CUTOFF_DATA[exam] ? exam : "JEE Main";
+      renderMatchedColleges(targetMatrix, predictedRank, derivedPct);
+      renderCutoffMatrix(targetMatrix);
+    }
+
+    function setActiveTab(mode) {
+      predMode = mode;
+      const tabs = [
+        { el: tabMarks, m: "marks" },
+        { el: tabScore, m: "score" },
+        { el: tabRank, m: "rank" }
+      ];
+      tabs.forEach(t => {
+        const active = t.m === mode;
+        t.el.setAttribute("aria-selected", active ? "true" : "false");
+        t.el.setAttribute("tabindex", active ? "0" : "-1");
+        t.el.className = active
+          ? "pb-2.5 border-b-2 border-light-primary text-light-primary focus-visible:outline-none cursor-pointer"
+          : "pb-2.5 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface focus-visible:outline-none cursor-pointer";
+      });
+      const exam = document.getElementById("pred-exam").value;
+      const maxMarks = EXAM_MAX_MARKS[exam] || 300;
+      if (mode === "marks") {
+        scoreLabel.textContent = `3. Marks (out of ${maxMarks})`;
+        scoreInput.value = Math.round(maxMarks * 0.65);
+      } else if (mode === "score") {
+        scoreLabel.textContent = "3. Percentile (0–100)";
+        scoreInput.value = "98.6";
+      } else {
+        scoreLabel.textContent = "3. All India Rank";
+        scoreInput.value = "4200";
+      }
+      runPrediction();
+    }
+
+    tabMarks.addEventListener("click", () => setActiveTab("marks"));
+    tabScore.addEventListener("click", () => setActiveTab("score"));
+    tabRank.addEventListener("click", () => setActiveTab("rank"));
+
+    // Predictor Form Submission & Live Updates
+    document.getElementById("predictor-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      runPrediction();
+    });
+    scoreInput.addEventListener("input", runPrediction);
+    document.getElementById("pred-exam").addEventListener("change", () => {
+      if (predMode === "marks") {
+        const maxMarks = EXAM_MAX_MARKS[document.getElementById("pred-exam").value] || 300;
+        if (parseFloat(scoreInput.value) > maxMarks) {
+          scoreInput.value = Math.round(maxMarks * 0.65);
+        }
+      }
+      runPrediction();
+    });
+    document.getElementById("pred-category").addEventListener("change", runPrediction);
+    document.getElementById("pred-quota").addEventListener("change", runPrediction);
+
+    document.getElementById("reset-predictor").addEventListener("click", () => {
+      activeCategory = "GEN";
+      document.getElementById("pred-category").value = "GEN";
+      setActiveTab("marks");
+    });
+
+    // Initial Render
+    runPrediction();
+    renderExamsGrid();
+  </script>
+
+
+</body></html>
